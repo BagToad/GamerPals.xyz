@@ -35,7 +35,7 @@ We allow active community members to have their streams automatically reposted t
 
 Moderators may remove members from the system as a matter of housekeeping for inactive members or members that violate community rules.
 
-{{< callout context="important" title="Important" icon="outline/info-circle" >}}
+{{< callout context="caution" title="Important" icon="outline/alert-triangle" >}}
 For our automatic notifications to work, you will need to have your Twitch connected to Discord with permissions turned on, as well as your Discord Activity Privacy set to be visible in all servers.
 {{</ callout >}}
 
