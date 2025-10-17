@@ -1,9 +1,9 @@
 ---
 title: "Rules"
-description: ""
+description: "GamerPals Code of Conduct"
 summary: ""
-date: 2023-09-07T16:04:48+02:00
-lastmod: 2023-09-07T16:04:48+02:00
+date: 2025-10-17T14:03:13-0600
+lastmod: 2025-10-17T14:03:13-0600
 draft: false
 weight: 810
 toc: true
@@ -103,8 +103,21 @@ These rules try to cover as much as possible but unforeseeable situations could 
 We're an English server and our staff is primarily English speaking. We cannot moderate what we cannot understand.
 {{< /details >}}
 
-{{< details "Do not impersonate staff" >}}
-Don't pretend to be staff; this includes but is not limited to: copying their profile picture, putting a hammer emoji in your name, having the same name as a staff member and pretending to be a member of the staff team.
+{{< details "Do not impersonate staff or GamerPals branding" >}}
+Do not pretend to be staff; this includes but is not limited to: copying their profile picture, putting a hammer emoji in your name, having the same name as a staff member and pretending to be a member of the staff team.
+
+Do not use GamerPals branding in _any_ way that could be seen as official without permission from the staff team.
+
+Some examples of community impersonation include:
+
+- Using the GamerPals name in any game servers names or in-game groups/clans/guilds
+- Using the GamerPals name in your nickname
+
+Any derivatives or variations of the GamerPals name or branding are also forbidden without prior permission from the staff team. For example:
+
+- Using "GamerPals" in another language
+- Using similar words or misspellings of "GamerPals"
+- Using acronyms such as "GP"
 {{< /details >}}
 
 {{< details "Follow the spirit of the rules" >}}
