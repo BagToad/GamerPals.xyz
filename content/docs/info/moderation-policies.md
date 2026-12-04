@@ -1,9 +1,9 @@
 ---
 title: "Moderation Policies"
-description: ""
+description: "GamerPals Moderation Policies"
 summary: ""
 date: 2023-09-07T16:04:48+02:00
-lastmod: 2023-09-07T16:04:48+02:00
+lastmod: 2026-12-03T18:35:00-06:00
 draft: false
 weight: 810
 toc: true
@@ -16,31 +16,39 @@ seo:
 
 ## General Moderation Policies
 
-This document describes general aspects about the moderation policy undertaken in GamerPals
+This document outlines how moderation works in GamerPals.
 
-### Punishment system
+{{< callout context="caution" title="Moderator Discretion" icon="outline/alert-triangle" >}}
+**All moderation actions are taken at staff discretion.** Any rule violation can result in a warning, a timeout, or an immediate permanent ban without prior warning.
+{{< /callout >}}
 
-Punishments for rule infractions in GamerPals follow a simple five-strike model. Each warning will result in a strike being applied on a member's moderation record. Subsequent strikes will automatically escalate as follows:
+### Enforcement {#punishment-system}
 
-1. (No action, warning only)
-2. 10 minute timeout
-3. 2 hour timeout
-4. 1 day timeout
-5. Permanent ban
+Moderators evaluate each situation based on severity, context, and a member's past history. Depending on the offense, staff may take any of the following actions:
 
-`timeout` = not being able to type or join a voice chat.
+- **Warnings:** An informal reminder or a formal notice from staff. Moderators typically use warnings for minor or situational issues to clarify expectations.
+- **Timeouts:** A temporary restriction that prevents a member from typing or joining voice channels. Duration depends on the situation, ranging from a short cooldown to longer periods.
+- **Bans:** Permanent removal from the server. Staff may issue an immediate ban without prior warnings or timeouts when the behavior warrants it.
 
-Staff have the right to immediately escalate to more severe punishments or punishments not present in this list, should it be found to be warranted in order to sufficiently shut down and deter misconduct by a member.
+If you are unsure whether something is allowed, ask staff first by [opening a ticket](https://discord.com/channels/142663614937956353/1374878540784337008).
 
-Strikes decay at a rate of 1 per every 60 days. In other words, a member with 4 strikes will be back to 0 strikes after roughly 8 months have passed.
+### Zero-Tolerance Offenses
 
-### Appealing Punishments
+Some behavior harms the community enough to warrant an immediate permanent ban, even on a first offense and even if it happens outside the server (such as in direct messages). Examples include, but are not limited to:
 
-If you believe that a punishment was erroneously issued to you, owing to an operational error by either an automated tool or a moderator, you may appeal by opening a ticket. Any punishments, including warnings, may be appealed.
+- Advertising or recruiting for other Discord servers, communities, or personal projects
+- Hate speech, bullying, or harassment
+- Romantic or sexual advances, including targeting a specific gender or sexual orientation or sending unsolicited sexual messages
 
-Appeals of manual moderation actions will be independently reviewed by staff members other than the actioning staff member, in order to ensure a fair appeals process
+This list is not exhaustive. Moderators may issue an immediate ban for any behavior that threatens the safety, comfort, or purpose of the community.
 
-If you feel like you have been wrongly banned, or you feel that you have bettered yourself after reflecting on the reason for your ban, you may send in an appeal and it will be considered by staff. Ban appeals shall be filed at [https://dyno.gg/form/38efff12/](https://dyno.gg/form/38efff12/)
+### Appealing Moderation Actions {#appealing-punishments}
 
-Appeals by third parties (i.e. someone other than the punished member) will be disregarded. Appeals must come from the receiving party of the punishment.
+If you believe a moderation action (including a warning or timeout) was issued in error by an automated tool or a moderator, you may appeal by [opening a ticket](https://discord.com/channels/142663614937956353/1374878540784337008).
+
+Appeals of manual moderation actions are independently reviewed by staff members other than the moderator who issued the action.
+
+If you have been banned and believe it was issued in error, or feel you have bettered yourself after reflecting on the reason for your ban, you may submit a ban appeal at [https://dyno.gg/form/38efff12/](https://dyno.gg/form/38efff12/). Submitting an appeal does not guarantee that a moderation action will be reversed.
+
+Appeals by third parties (i.e. someone other than the affected member) will be disregarded. Appeals must come directly from the person who received the action.
 
